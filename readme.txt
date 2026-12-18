@@ -4,7 +4,7 @@ Tags: configurator, budget, pricing, product, calculator
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -95,6 +95,10 @@ Budgets are saved as enquiry posts (Pro) and PDF files in `/wp-content/uploads/q
 5. Budget admin view — enquiry with line editor
 
 == Changelog ==
+
+= 2.0.1 =
+* Tested: Compatible with WordPress 7.2.
+* Fixed: Contact form field keys corrected in enquiry save (email, name, phone, city, state, comments without _field suffix).
 
 = 2.0.0 =
 * Refactored: Major code refactor for improved performance, maintainability, and extensibility to publish in the WordPress plugin directory.
